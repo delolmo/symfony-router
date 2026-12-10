@@ -22,9 +22,11 @@ jobs:
       matrix:
         include:
           - php: '8.4'
-            floor: '8.4.27'
+            floor: '8.4.28'
           - php: '8.5'
-            floor: '8.5.12'
+            floor: '8.5.13'
+          - php: '8.6'
+            floor: '8.6.0'
 
     steps:
       - name: Checkout
@@ -50,7 +52,7 @@ jobs:
 
       # composer.json pins the platform to the lowest supported release, so
       # Composer never checks the runtime: fail before testing on a release
-      # without the CVE-2026-109618 and CVE-2026-109619 fixes.
+      # without the fixes from the 19 November 2026 security releases.
       - name: Require a PHP release with the CVE fixes
         run: php -r 'if (version_compare(PHP_VERSION, $argv[1], "<")) { fwrite(STDERR, "PHP " . PHP_VERSION . " is below " . $argv[1] . "\n"); exit(1); }' '${{ matrix.floor }}'
 
@@ -80,7 +82,7 @@ jobs:
       matrix:
         include:
           - php: '8.4'
-            floor: '8.4.27'
+            floor: '8.4.28'
 
     steps:
       - name: Checkout
@@ -103,7 +105,7 @@ jobs:
 
       # composer.json pins the platform to the lowest supported release, so
       # Composer never checks the runtime: fail before testing on a release
-      # without the CVE-2026-109618 and CVE-2026-109619 fixes.
+      # without the fixes from the 19 November 2026 security releases.
       - name: Require a PHP release with the CVE fixes
         run: php -r 'if (version_compare(PHP_VERSION, $argv[1], "<")) { fwrite(STDERR, "PHP " . PHP_VERSION . " is below " . $argv[1] . "\n"); exit(1); }' '${{ matrix.floor }}'
 

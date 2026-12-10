@@ -6,6 +6,7 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Security
 
+- Require PHP 8.4.28 or later on 8.4 and 8.5.13 or later on 8.5, the 19 November 2026 security releases (CVE-2026-115560, CVE-2026-126714, CVE-2026-127960, CVE-2026-128064, CVE-2026-128090, CVE-2026-129289, CVE-2026-129291, CVE-2026-129292, CVE-2026-129481, CVE-2026-129496, CVE-2026-129501, CVE-2026-129506, CVE-2026-129538, CVE-2026-15353, and on 8.5 also CVE-2026-129182, CVE-2026-129474, CVE-2026-48841, CVE-2026-129438). PHP 8.6 is tested in CI.
 - Require `symfony/routing` 8.1.12 or later, the release fixing CVE-2026-133746 and CVE-2026-133754.
 
 ## [4.1.2] - 2026-10-29

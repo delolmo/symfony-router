@@ -26,7 +26,7 @@
         "issues": "https://github.com/delolmo/symfony-router/issues"
     },
     "require": {
-        "php": "~8.4.27 || ^8.5.12",
+        "php": "~8.4.28 || ^8.5.13",
         "psr/http-factory": "^1.1",
         "psr/http-message": "^1.1 || ^2.0",
         "psr/http-server-handler": "^1.0",
@@ -73,7 +73,7 @@
             "infection/extension-installer": true
         },
         "platform": {
-            "php": "8.4.27"
+            "php": "8.4.28"
         },
         "sort-packages": true
     },

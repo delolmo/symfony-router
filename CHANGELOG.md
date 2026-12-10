@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Security
+
+- Require `symfony/routing` 8.1.12 or later, the release fixing CVE-2026-133746 and CVE-2026-133754.
+
 ## [4.1.2] - 2026-10-29
 
 ### Changed

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "bdde8c4769b67021c0c55449124cadb6",
+    "content-hash": "47c73396eba7c56d45bd06f616f6823c",
     "packages": [
         {
             "name": "psr/http-factory",
@@ -11335,7 +11335,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.4.29 || ^8.5.14"
+        "php": "~8.4.29 || ~8.5.14 || ^8.6.1"
     },
     "platform-dev": {},
     "platform-overrides": {

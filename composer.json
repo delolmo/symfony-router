@@ -31,8 +31,8 @@
         "psr/http-message": "^1.1 || ^2.0",
         "psr/http-server-handler": "^1.0",
         "psr/http-server-middleware": "^1.0",
-        "symfony/psr-http-message-bridge": "^8.1",
-        "symfony/routing": "^8.1.12"
+        "symfony/psr-http-message-bridge": "^8.1.15",
+        "symfony/routing": "^8.1.15"
     },
     "require-dev": {
         "captainhook/captainhook-phar": "^5.29.3",

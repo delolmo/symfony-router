@@ -4,6 +4,11 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Security
+
+- Require `symfony/routing` 8.1.15 or later, the release fixing CVE-2026-149619, CVE-2026-149620 and CVE-2026-149621.
+- Require `symfony/psr-http-message-bridge` 8.1.15 or later, the release fixing CVE-2026-149647 and CVE-2026-149648.
+
 ## [4.2.0] - 2026-12-10
 
 ### Security

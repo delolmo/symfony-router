@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "116037bcba1c48028e1c17d63f24c754",
+    "content-hash": "5ac9934b5e60f1a4ea35bc979cba186f",
     "packages": [
         {
             "name": "psr/http-factory",
@@ -1726,12 +1726,12 @@
             "version": "5.3.3",
             "source": {
                 "type": "git",
-                "url": "https://github.com/captainhookphp/plugin-composer.git",
+                "url": "https://github.com/captainhook-git/plugin-composer.git",
                 "reference": "0a802aaf7742ef22b5cbccd586d99e16d9d23a39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/captainhookphp/plugin-composer/zipball/0a802aaf7742ef22b5cbccd586d99e16d9d23a39",
+                "url": "https://api.github.com/repos/captainhook-git/plugin-composer/zipball/0a802aaf7742ef22b5cbccd586d99e16d9d23a39",
                 "reference": "0a802aaf7742ef22b5cbccd586d99e16d9d23a39",
                 "shasum": ""
             },
@@ -11353,11 +11353,11 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.4.28 || ^8.5.13"
+        "php": "~8.4.29 || ^8.5.14"
     },
     "platform-dev": {},
     "platform-overrides": {
-        "php": "8.4.28"
+        "php": "8.4.29"
     },
     "plugin-api-version": "2.11.0"
 }

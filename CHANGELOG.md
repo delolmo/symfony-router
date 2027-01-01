@@ -4,6 +4,11 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Security
+
+- Exclude `symfony/routing` and `symfony/psr-http-message-bridge` 8.2.0 and 8.2.1: the 8.1.15 floor did not cover the 8.2 branch, whose fix for CVE-2026-149619, CVE-2026-149620, CVE-2026-149621, CVE-2026-149647 and CVE-2026-149648 is 8.2.2.
+- Conflict with `symfony/http-foundation` below 8.1.15 and with 8.2.0 and 8.2.1, the releases without the 16 December 2026 fixes (CVE-2026-149601, CVE-2026-149602, CVE-2026-149603, CVE-2026-149622, CVE-2026-149628, CVE-2026-150267, CVE-2026-151222, CVE-2026-151726); the bridge alone allows any 7.4 or 8.x release.
+
 ## [4.3.0] - 2026-12-27
 
 ### Security

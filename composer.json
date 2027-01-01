@@ -31,8 +31,8 @@
         "psr/http-message": "^1.1 || ^2.0",
         "psr/http-server-handler": "^1.0",
         "psr/http-server-middleware": "^1.0",
-        "symfony/psr-http-message-bridge": "^8.1.15",
-        "symfony/routing": "^8.1.15"
+        "symfony/psr-http-message-bridge": "~8.1.15 || ^8.2.2",
+        "symfony/routing": "~8.1.15 || ^8.2.2"
     },
     "require-dev": {
         "captainhook/captainhook-phar": "^5.29.4",
@@ -53,6 +53,9 @@
         "roave/security-advisories": "dev-latest",
         "shipmonk/composer-dependency-analyser": "^1.8.4",
         "vimeo/psalm": "^7.55"
+    },
+    "conflict": {
+        "symfony/http-foundation": "<8.1.15 || >=8.2 <8.2.2"
     },
     "autoload": {
         "psr-4": {

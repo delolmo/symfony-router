@@ -4,6 +4,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [4.4.0] - 2027-01-01
+
 ### Security
 
 - Exclude `symfony/routing` and `symfony/psr-http-message-bridge` 8.2.0 and 8.2.1: the 8.1.15 floor did not cover the 8.2 branch, whose fix for CVE-2026-149619, CVE-2026-149620, CVE-2026-149621, CVE-2026-149647 and CVE-2026-149648 is 8.2.2.
@@ -55,7 +57,8 @@ All notable changes to this project are documented in this file. The format foll
 
 - Last release before this changelog.
 
-[Unreleased]: https://github.com/delolmo/symfony-router/compare/4.3.0...HEAD
+[Unreleased]: https://github.com/delolmo/symfony-router/compare/4.4.0...HEAD
+[4.4.0]: https://github.com/delolmo/symfony-router/compare/4.3.0...4.4.0
 [4.3.0]: https://github.com/delolmo/symfony-router/compare/4.2.0...4.3.0
 [4.2.0]: https://github.com/delolmo/symfony-router/compare/4.1.2...4.2.0
 [4.1.2]: https://github.com/delolmo/symfony-router/compare/4.1.1...4.1.2
